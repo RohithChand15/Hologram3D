@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HoloDraw 3D</string>
+    <string name="camera_permission_title">Holographic Camera Access</string>
+    <string name="camera_permission_desc">HoloDraw 3D uses your live camera feed and on-device MediaPipe hand tracking to sculpt glowing 3D holograms in mid-air.</string>
+    <string name="camera_permission_cta">Enable Camera</string>
+    <string name="camera_permission_denied">Camera permission is needed to track hand gestures. You can enable it in system settings or draw using touch gestures.</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="continue_touch_mode">Use Touch Studio</string>
+</resources>

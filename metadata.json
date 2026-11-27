@@ -1,0 +1,8 @@
+{
+  "name": "HoloDraw 3D",
+  "description": "Futuristic camera-based 3D hologram drawing and gesture interaction studio powered by MediaPipe hand tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
